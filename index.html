@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camila: Logbook do Código (Semestre)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* CSS Personalizado para o tema Dark/Néon */
+        body {
+            background-color: #1C1C1E; /* Fundo Profundo */
+            color: #D8D8D8; /* Neutro Suave */
+        }
+        .navbar {
+            background-color: #0E0E10 !important;
+            border-bottom: 2px solid #00FFC0;
+        }
+        .btn-neon {
+            background-color: #00FFC0;
+            color: #1C1C1E;
+            border: none;
+            font-weight: bold;
+        }
+        .btn-neon:hover {
+            background-color: #00E5AD;
+            color: #1C1C1E;
+        }
+        .btn-outline-light {
+            color: #00FFC0;
+            border-color: #00FFC0;
+        }
+        .btn-outline-light:hover {
+            background-color: #00FFC0;
+            color: #1C1C1E;
+        }
+        .modal-content {
+            background-color: #1C1C1E;
+            border: 2px solid #00FFC0;
+        }
+        .modal-header {
+            border-bottom: 1px solid #38383a;
+        }
+        .modal-footer {
+            border-top: 1px solid #38383a;
+        }
+        .card-epic {
+            border: 2px solid #FF6347 !important;
+        }
+        .text-epic {
+            color: #FF6347 !important;
+        }
+        .comentario-card {
+            background-color: #0E0E10;
+            border: 1px solid #38383a;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+        .comentario-card:hover {
+            border-color: #00FFC0;
+        }
+        .estrelas {
+            color: #FFD700;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-dark navbar-expand-lg sticky-top">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#" style="color: #00FFC0; font-weight: 700;">[Seu Nome Aqui]</a>
+        <button class="btn btn-neon ms-auto" data-bs-toggle="modal" data-bs-target="#modalComentarios">
+            💬 Comentários
+        </button>
+        <span class="text-white-50 ms-3">"Isso aqui pode estar certo… mas tá chato. Vamos melhorar."</span>
+    </div>
+</nav>
+
+<div class="container my-5">
+    <h1 class="text-white mb-4" style="color: #00FFC0;">Logbook de Código: De Agosto a Setembro</h1>
+    <p class="lead text-muted">Registro completo das atividades do semestre, conforme linha do tempo.</p>
+
+    <div class="row mt-4">
+
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card text-white card-epic" style="background-color: #1C1C1E;">
+                <div class="card-body">
+                    <h5 class="card-title text-epic">TCC: Início da Missão (Fase 1)</h5>
+                    <p class="card-text text-muted">Início em 5 de Agosto</p>
+                    
+                    <span class="badge bg-danger me-1">Desafio Épico</span>
+                    <span class="badge bg-secondary">Planejamento</span>
+
+                    <hr style="border-color: #38383a;">
+
+                    <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalTCC">
+                        Decifrar Código
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card text-white" style="background-color: #1C1C1E; border: 1px solid #00FFC0;">
+                <div class="card-body">
+                    <h5 class="card-title" style="color: #00FFC0;">"Testes" - Aula 1</h5>
+                    <p class="card-text text">1 de Agosto</p>
+                    
+                    <span class="badge bg-info me-1">Conceitos Base</span>
+
+                    <hr style="border-color: #38383a;">
+
+                    <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalTeste1">
+                        Decifrar Código
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card text-white" style="background-color: #1C1C1E; border: 1px solid #00FFC0;">
+                <div class="card-body">
+                    <h5 class="card-title" style="color: #00FFC0;">"Testes" - Aula 3 (Parte I)</h5>
+                    <p class="card-text text-muted">12 de Agosto</p>
+                    
+                    <span class="badge bg-info me-1">Reforço de Lógica</span>
+
+                    <hr style="border-color: #38383a;">
+
+                    <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalTeste3_1">
+                        Decifrar Código
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card text-white" style="background-color: #1C1C1E; border: 1px solid #00FFC0;">
+                <div class="card-body">
+                    <h5 class="card-title" style="color: #00FFC0;">Podcast (Projeto Multimídia)</h5>
+                    <p class="card-text text-muted">15 de Agosto</p>
+                    
+                    <span class="badge bg-warning me-1" style="color: #1C1C1E;">Soft Skills</span>
+                    <span class="badge bg-secondary">Comunicação</span>
+
+                    <hr style="border-color: #38383a;">
+
+                    <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalPodcast">
+                        Decifrar Código
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card text-white" style="background-color: #1C1C1E; border: 1px solid #00FFC0;">
+                <div class="card-body">
+                    <h5 class="card-title" style="color: #00FFC0;">"Testes" - Aula 4</h5>
+                    <p class="card-text text-muted">19 de Agosto</p>
+                    
+                    <span class="badge bg-info me-1">Análise</span>
+
+                    <hr style="border-color: #38383a;">
+
+                    <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalTeste4">
+                        Decifrar Código
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card text-white" style="background-color: #1C1C1E; border: 1px solid #00FFC0;">
+                <div class="card-body">
+                    <h5 class="card-title" style="color: #00FFC0;">"Testes" - Aula 5</h5>
+                    <p class="card-text text-muted">26 de Agosto</p>
+                    
+                    <span class="badge bg-info me-1">Debugging</span>
+
+                    <hr style="border-color: #38383a;">
+
+                    <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalTeste5">
+                        Decifrar Código
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card text-white" style="background-color: #1C1C1E; border: 1px solid #00FFC0;">
+                <div class="card-body">
+                    <h5 class="card-title" style="color: #00FFC0;">"Testes" - Aula 6</h5>
+                    <p class="card-text text-muted">2 de Setembro</p>
+                    
+                    <span class="badge bg-info me-1">Refatoração</span>
+
+                    <hr style="border-color: #38383a;">
+
+                    <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalTeste6">
+                        Decifrar Código
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card text-white" style="background-color: #1C1C1E; border: 1px solid #00FFC0;">
+                <div class="card-body">
+                    <h5 class="card-title" style="color: #00FFC0;">Bootstrap: Aula 1 (Grid System)</h5>
+                    <p class="card-text text-muted">9 de Setembro</p>
+                    
+                    <span class="badge bg-primary me-1">HTML/CSS</span>
+                    <span class="badge bg-info">Bootstrap</span>
+
+                    <hr style="border-color: #38383a;">
+
+                    <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalBootstrap1">
+                        Decifrar Código
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card text-white" style="background-color: #1C1C1E; border: 1px solid #00FFC0;">
+                <div class="card-body">
+                    <h5 class="card-title" style="color: #00FFC0;">Bootstrap: Aula 2 + Arduino</h5>
+                    <p class="card-text text-muted">16 de Setembro</p>
+                    
+                    <span class="badge bg-primary me-1">Front-End</span>
+                    <span class="badge bg-danger">Hardware/IoT</span>
+
+                    <hr style="border-color: #38383a;">
+
+                    <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalBootstrap2Arduino">
+                        Decifrar Código
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card text-white" style="background-color: #1C1C1E; border: 1px solid #00FFC0;">
+                <div class="card-body">
+                    <h5 class="card-title" style="color: #00FFC0;">Bootstrap: Aula 3 (Componentes)</h5>
+                    <p class="card-text text-muted">19 de Setembro</p>
+                    
+                    <span class="badge bg-primary me-1">Componentes</span>
+
+                    <hr style="border-color: #38383a;">
+
+                    <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalBootstrap3">
+                        Decifrar Código
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card text-white" style="background-color: #1C1C1E; border: 1px solid #00FFC0;">
+                <div class="card-body">
+                    <h5 class="card-title" style="color: #00FFC0;">Arduino: Aula 7 (Lógica C/C++)</h5>
+                    <p class="card-text text-muted">23 de Setembro</p>
+                    
+                    <span class="badge bg-danger me-1">Hardware</span>
+
+                    <hr style="border-color: #38383a;">
+
+                    <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalArduino7">
+                        Decifrar Código
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card text-white card-epic" style="background-color: #1C1C1E;">
+                <div class="card-body">
+                    <h5 class="card-title text-epic">Bootstrap: Aula 4 (Cards/Modals)</h5>
+                    <p class="card-text text-muted">26 de Setembro</p>
+                    
+                    <span class="badge bg-danger me-1">Estruturação Crítica</span>
+                    <span class="badge bg-info">Bootstrap</span>
+
+                    <hr style="border-color: #38383a;">
+
+                    <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalBootstrap4">
+                        Decifrar Código
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card text-white" style="background-color: #1C1C1E; border: 1px solid #00FFC0;">
+                <div class="card-body">
+                    <h5 class="card-title" style="color: #00FFC0;">Arduino: Aula 8 (Finalização)</h5>
+                    <p class="card-text text-muted">26 de Setembro</p>
+                    
+                    <span class="badge bg-danger me-1">Hardware/IoT</span>
+
+                    <hr style="border-color: #38383a;">
+
+                    <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#modalArduino8">
+                        Decifrar Código
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Modal de Comentários -->
+<div class="modal fade" id="modalComentarios" tabindex="-1" aria-labelledby="modalComentariosLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" style="color: #00FFC0;" id="modalComentariosLabel">💬 Sistema de Comentários</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <!-- Formulário de Criação -->
+                    <div class="col-md-5 mb-4">
+                        <h6 style="color: #00FFC0;">Adicionar Novo Comentário</h6>
+                        <form id="formComentario">
+                            <div class="mb-3">
+                                <label for="nomeUsuario" class="form-label">Nome</label>
+                                <input type="text" class="form-control" id="nomeUsuario" required style="background-color: #0E0E10; color: #D8D8D8; border-color: #00FFC0;">
+                            </div>
+                            <div class="mb-3">
+                                <label for="emailUsuario" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="emailUsuario" required style="background-color: #0E0E10; color: #D8D8D8; border-color: #00FFC0;">
+                            </div>
+                            <div class="mb-3">
+                                <label for="projetoRelacionado" class="form-label">Projeto Relacionado</label>
+                                <select class="form-select" id="projetoRelacionado" required style="background-color: #0E0E10; color: #D8D8D8; border-color: #00FFC0;">
+                                    <option value="" selected>Selecione um projeto...</option>
+                                    <option value="TCC">TCC: Início da Missão</option>
+                                    <option value="Testes Aula 1">Testes - Aula 1</option>
+                                    <option value="Testes Aula 3">Testes - Aula 3</option>
+                                    <option value="Podcast">Podcast</option>
+                                    <option value="Testes Aula 4">Testes - Aula 4</option>
+                                    <option value="Testes Aula 5">Testes - Aula 5</option>
+                                    <option value="Testes Aula 6">Testes - Aula 6</option>
+                                    <option value="Bootstrap Aula 1">Bootstrap - Aula 1</option>
+                                    <option value="Bootstrap Aula 2">Bootstrap - Aula 2 + Arduino</option>
+                                    <option value="Bootstrap Aula 3">Bootstrap - Aula 3</option>
+                                    <option value="Arduino Aula 7">Arduino - Aula 7</option>
+                                    <option value="Bootstrap Aula 4">Bootstrap - Aula 4</option>
+                                    <option value="Arduino Aula 8">Arduino - Aula 8</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="comentarioTexto" class="form-label">Comentário</label>
+                                <textarea class="form-control" id="comentarioTexto" rows="4" required style="background-color: #0E0E10; color: #D8D8D8; border-color: #00FFC0;"></textarea>
+                            </div>
+                            <div class="mb-3">
+                                <label for="avaliacaoNota" class="form-label">Avaliação (1-5 estrelas)</label>
+                                <input type="number" class="form-control" id="avaliacaoNota" min="1" max="5" value="5" required style="background-color: #0E0E10; color: #D8D8D8; border-color: #00FFC0;">
+                            </div>
+                            <button type="submit" class="btn btn-neon w-100">Enviar Comentário</button>
+                        </form>
+                    </div>
+
+                    <!-- Área de Leitura dos Comentários -->
+                    <div class="col-md-7">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h6 style="color: #00FFC0;">Comentários Registrados (<span id="totalComentarios">0</span>)</h6>
+                            <div>
+                                <button class="btn btn-sm btn-outline-light me-2" onclick="exportarJSON()">📥 Exportar JSON</button>
+                                <button class="btn btn-sm btn-outline-light" onclick="limparComentarios()">🗑️ Limpar Todos</button>
+                            </div>
+                        </div>
+                        <div id="listaComentarios" style="max-height: 500px; overflow-y: auto;">
+                            <p class="text-muted text-center">Nenhum comentário cadastrado ainda.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modals dos Projetos -->
+<div class="modal fade" id="modalTCC" tabindex="-1" aria-labelledby="modalTCCLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title text-epic" id="modalTCCLabel">TCC: O Desafio de Escala</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Tecnologias Envolvidas:</h6>
+                <p>HTML, CSS, JavaScript, Banco de dados sqlite.</p>
+                
+                <h6 class="mt-3 text-epic">O Desafio (Onde a coisa ficou feia):</h6>
+                <p>O TCC é o projeto mais difícil pela sua escala e gerenciamento de tempo. É preciso atuar como Arquiteto, Desenvolvedor e Gerente de Projeto. A dificuldade está em manter a coesão do código e a disciplina de documentação ao longo de meses.</p>
+
+                <h6 class="mt-3" style="color: #00FFC0;">A Solução e Aprendizado (A Vitória!):</h6>
+                <p>Em andamento...</p>
+
+                <hr>
+                <a href="#" class="btn btn-neon" target="_blank" style="display: none;">Acessar Projeto (Link/Repo)</a>
+                <p class="text-muted mt-2">Link de acesso não disponível (conceitual ou em progresso).</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalTeste1" tabindex="-1" aria-labelledby="modalTeste1Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" style="color: #00FFC0;" id="modalTeste1Label">"Testes" - Aula 1: Lógica Base</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Tecnologias Envolvidas:</h6>
+                <p>
+                    Técnicas de Teste: Teste de caixa preta, teste exploratório;
+                    Lógica de Programação;
+                    Simulações com múltiplos usuários/jogadores.</p>
+                
+                <h6 class="mt-3 text-epic">O Desafio (Onde a coisa ficou feia):</h6>
+                <p>O maior desafio foi prever todos os caminhos possíveis que o jogador poderia seguir e garantir que a IA calculasse os pontos de maneira justa em todos eles. Criar cenários variados exigiu antecipar erros lógicos e decisões imprevisíveis do usuário.</p>
+                <hr>
+                <a href="#" class="btn btn-neon" target="_blank" style="display: none;">Acessar Projeto (Link/Repo)</a>
+                <p class="text-muted mt-2">Link de acesso não disponível.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalTeste3_1" tabindex="-1" aria-labelledby="modalTeste3_1Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" style="color: #00FFC0;" id="modalTeste3_1Label">"Testes" - Aula 3 (Parte I): Funções e Escopo</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Tecnologias Envolvidas:</h6>
+                <p>HTML5 – Estrutura do formulário e tabela de visualização
+                    CSS (básico) – Estilização da página (se aplicável)
+                    JavaScript (Vanilla) – Manipulação de dados, eventos e armazenamento
+                    Local Storage – Armazenamento persistente de dados no navegador
+                    Testes de Software – Execução e registro dos testes no sistema de outro aluno
+                    Relatório em PDF (Canvas) – Documentação dos testes aplicados dos colegas</p>
+                
+                <h6 class="mt-3 text-epic">O Desafio (Onde a coisa ficou feia):</h6>
+                <p>Analisar de forma eficiente e critica o desenvolvimento do colega ao lado, da mesma forma que aceitamos suas resenhas conciderando o conhecimento em aula.</p>
+
+
+                <hr>
+                <a href="#" class="btn btn-neon" target="_blank" style="display: none;">Acessar Projeto (Link/Repo)</a>
+                <p class="text-muted mt-2">Link de acesso não disponível.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalPodcast" tabindex="-1" aria-labelledby="modalPodcastLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" style="color: #00FFC0;" id="modalPodcastLabel">Podcast: O Debug de Soft Skills</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Tecnologias Envolvidas:</h6>
+                <p>Edição de Áudio, Roteirização, Oratória, Comunicação Estruturada.</p>
+                
+                <h6 class="mt-3 text-epic">O Desafio (Onde a coisa ficou feia):</h6>
+                <p>O desafio não era técnico, mas de comunicação. Dominar o conteúdo e as falas com maestria sem consultas, além de controlar as reações durante a gravação</p>
+
+                <h6 class="mt-3" style="color: #00FFC0;">A Solução e Aprendizado (A Vitória!):</h6>
+                <p>desenvolvi um conhecimento muito mais aprofundado sobre IOT e minha oratória</p>
+
+                <hr>
+                <a href="#" class="btn btn-neon" target="_blank" style="display: none;">Acessar Projeto (Link/Repo)</a>
+                <p class="text-muted mt-2">Link de acesso não disponível.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalTeste4" tabindex="-1" aria-labelledby="modalTeste4Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" style="color: #00FFC0;" id="modalTeste4Label">"Testes" Aula 4</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Tecnologias Envolvidas:</h6>
+                <p>Engenharia de Requisitos,
+                    Planejamento de Testes,
+                    Testes Funcionais e Não Funcionais,
+                    Gerenciamento de Projeto,
+                    Criação de Documento Profissional (Canva),
+                    Colaboração em Equipe.</p>
+                
+                <h6 class="mt-3 text-epic">O Desafio (Onde a coisa ficou feia):</h6>
+                <p>separar os materiais com os integrantes, mas continuar a par do conteúdo como um todo</p>
+
+                <hr>
+                <a href="#" class="btn btn-neon" target="_blank" style="display: none;">Acessar Projeto (Link/Repo)</a>
+                <p class="text-muted mt-2">Link de acesso não disponível.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalTeste5" tabindex="-1" aria-labelledby="modalTeste5Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" style="color: #00FFC0;" id="modalTeste5Label">"Testes" - Aula 5: Debugging e Exceções</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Tecnologias Envolvidas:</h6>
+                <p>Ferramentas de Debugging, `try...catch` (ou similar), Tratamento de Exceções e Erros.</p>
+                
+                <h6 class="mt-3 text-epic">O Desafio (Onde a coisa ficou feia):</h6>
+                <p>A fase de **debugging real**. Não aceitar a falha, mas sim rastrear a causa. O desafio era não apenas corrigir o sintaxe, mas entender o **fluxo de execução** que levou ao *crash*. É como ser um detetive de código.</p>
+
+                <h6 class="mt-3" style="color: #00FFC0;">A Solução e Aprendizado (A Vitória!):</h6>
+                <p>Passei a utilizar o **debugger do IDE** para *passar linha por linha*. Isso me fez enxergar exatamente como o dado se transforma. Aprendi que o `try...catch` não é só para "esconder" o erro, mas para garantir uma **saída controlada e documentada**.</p>
+
+                <hr>
+                <a href="#" class="btn btn-neon" target="_blank" style="display: none;">Acessar Projeto (Link/Repo)</a>
+                <p class="text-muted mt-2">Link de acesso não disponível.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalTeste6" tabindex="-1" aria-labelledby="modalTeste6Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" style="color: #00FFC0;" id="modalTeste6Label">"Testes" - Aula 6: Refatoração e Padrões</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Tecnologias Envolvidas:</h6>
+                <p>Princípios SOLID, Refatoração, *Code Review* (autocrítica), Otimização de Algoritmos.</p>
+                
+                <h6 class="mt-3 text-epic">O Desafio (Onde a coisa ficou feia):</h6>
+                <p>O teste final: olhar para um código que **funciona**, mas está **feio e redundante** (o famoso *spaghetti code*), e ter a coragem de refatorar. A dificuldade é reescrever sem quebrar a funcionalidade existente.</p>
+
+                <h6 class="mt-3" style="color: #00FFC0;">A Solução e Aprendizado (A Vitória!):</h6>
+                <p>Descobri o poder da **refatoração modular**. Eu isolo a parte que precisa ser melhorada, refaço, e rodo os testes para garantir a **compatibilidade retroativa**. Isso me ensinou a não me apaixonar pelo meu código, deletando sem piedade o que for inútil.</p>
+
+                <hr>
+                <a href="#" class="btn btn-neon" target="_blank" style="display: none;">Acessar Projeto (Link/Repo)</a>
+                <p class="text-muted mt-2">Link de acesso não disponível.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalBootstrap1" tabindex="-1" aria-labelledby="modalBootstrap1Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" style="color: #00FFC0;" id="modalBootstrap1Label">Bootstrap: Aula 1 (Grid System)</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Tecnologias Envolvidas:</h6>
+                <p>Bootstrap 5, HTML Semântico, Media Queries (implícitas no Grid).</p>
+                
+                <h6 class="mt-3 text-epic">O Desafio (Onde a coisa ficou feia):</h6>
+                <p>Entender a lógica do **Grid System** (`col-md-`, `col-lg-`). O desafio é visualizar como a página vai se reestruturar em **12 colunas** quando o usuário estiver em um celular ou um monitor 4K. É design responsivo na prática.</p>
+
+                <h6 class="mt-3" style="color: #00FFC0;">A Solução e Aprendizado (A Vitória!):</h6>
+                <p>Abraçar a filosofia **Mobile First**. Começar o layout pensando nas telas pequenas para garantir a responsividade. O Grid é como um vetor perfeito que se adapta a qualquer dimensão espacial.</p>
+
+                <hr>
+                <a href="#" class="btn btn-neon" target="_blank" style="display: none;">Acessar Projeto (Link/Repo)</a>
+                <p class="text-muted mt-2">Link de acesso não disponível.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalBootstrap2Arduino" tabindex="-1" aria-labelledby="modalBootstrap2ArduinoLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" style="color: #00FFC0;" id="modalBootstrap2ArduinoLabel">Bootstrap: Aula 2 + Arduino (Ponte de Conhecimento)</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Tecnologias Envolvidas:</h6>
+                <p>Bootstrap Utilitários (cores, espaçamento), Programação Arduino (C/C++), Conceitos de IoT.</p>
+                
+                <h6 class="mt-3 text-epic">O Desafio (Onde a coisa ficou feia):</h6>
+                <p>Fazer a **conexão conceitual** entre o design visual (Bootstrap) e a lógica de baixo nível (Arduino). O desafio não era o código, mas a **transferência de lógica** entre domínios totalmente diferentes (Interface vs Hardware).</p>
+
+                <h6 class="mt-3" style="color: #00FFC0;">A Solução e Aprendizado (A Vitória!):</h6>
+                <p>Entendi que **lógica é universal**. Um `if` que acende um LED no Arduino é o mesmo `if` que mostra um alerta no Bootstrap. Apenas a sintaxe e o "ambiente" mudam. Isso me deu a confiança para experimentar linguagens exóticas como Forth ou Crystal.</p>
+
+                <hr>
+                <a href="#" class="btn btn-neon" target="_blank" style="display: none;">Acessar Projeto (Link/Repo)</a>
+                <p class="text-muted mt-2">Link de acesso não disponível.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalBootstrap3" tabindex="-1" aria-labelledby="modalBootstrap3Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" style="color: #00FFC0;" id="modalBootstrap3Label">Bootstrap: Aula 3 (Componentes Interativos)</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Tecnologias Envolvidas:</h6>
+                <p>Componentes JS do Bootstrap (Dropdowns, Navbars, Carousels), HTML Estruturado.</p>
+                
+                <h6 class="mt-3 text-epic">O Desafio (Onde a coisa ficou feia):</h6>
+                <p>Integrar o **JavaScript** que vem com o Bootstrap. O desafio era garantir que o arquivo `bootstrap.bundle.min.js` fosse linkado corretamente e que não houvesse. Um componente que não funciona é um disperdício visual.</p>
+
+                <h6 class="mt-3" style="color: #00FFC0;">A Solução e Aprendizado (A Vitória!):</h6>
+                <p>Aprendi a sempre colocar o JS **antes de fechar o `</body>`** e a inspecionar o Console do Navegador (F12) em busca de erros de carregamento de recursos. O *Code Review* do navegador é sempre o primeiro passo.</p>
+
+                <hr>
+                <a href="#" class="btn btn-neon" target="_blank" style="display: none;">Acessar Projeto (Link/Repo)</a>
+                <p class="text-muted mt-2">Link de acesso não disponível.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalArduino7" tabindex="-1" aria-labelledby="modalArduino7Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" style="color: #00FFC0;" id="modalArduino7Label">Arduino: Aula 7 (Lógica C/C++)</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Tecnologias Envolvidas:</h6>
+                <p>tinkercad</p>
+                
+                <h6 class="mt-3 text-epic">O Desafio (Onde a coisa ficou feia):</h6>
+                <p>O **ajuste fino do *delay***. A dificuldade era fazer o código rodar em **tempo real** no hardware, lidando com a latência e a natureza sequencial do Arduino. É uma programação onde cada milissegundo conta, diferente do alto nível.</p>
+
+                <h6 class="mt-3" style="color: #00FFC0;">A Solução e Aprendizado (A Vitória!):</h6>
+                <p>O valor de codificar **direto no hardware**. Debugar aqui é ligar o LED certo, no tempo certo. Isso me fez valorizar o **controle de baixo nível** e me ensinou a pensar no *timing* e eficiência de cada instrução.</p>
+
+                <hr>
+                <a href="#" class="btn btn-neon" target="_blank" style="display: none;">Acessar Projeto (Link/Repo)</a>
+                <p class="text-muted mt-2">Link de acesso não disponível.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalBootstrap4" tabindex="-1" aria-labelledby="modalBootstrap4Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title text-epic" id="modalBootstrap4Label">Bootstrap: Aula 4 (Cards & Modals)</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Tecnologias Envolvidas:</h6>
+                <p>Bootstrap 5 (Cards, Modals), HTML Semântico, Atributos `data-bs-*`.</p>
+                
+                <h6 class="mt-3 text-epic">O Desafio (Onde a coisa ficou feia):</h6>
+                <p>Dominar a **comunicação entre componentes**, especificamente ligar o botão no **Card** ao **Modal**. O desafio reside nos **IDs e atributos *data-bs-***. Se um `id` está errado, a função inteira para, e o erro não é sempre óbvio no console.</p>
+
+                <h6 class="mt-3" style="color: #00FFC0;">A Solução e Aprendizado (A Vitória!):</h6>
+                <p>Entendi a regra de ouro do Bootstrap: o valor do atributo `data-bs-target` no botão deve ser **exatamente** `#` seguido do `id` do Modal. Isso me ensinou a ler a documentação e a prestar atenção aos detalhes de comunicação entre componentes para um *front-end* responsivo e interativo.</p>
+
+                <hr>
+                <a href="#" class="btn btn-neon" target="_blank" style="display: none;">Acessar Projeto (Link/Repo)</a>
+                <p class="text-muted mt-2">Link de acesso não disponível.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalArduino8" tabindex="-1" aria-labelledby="modalArduino8Label" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" style="color: #00FFC0;" id="modalArduino8Label">Arduino: Aula 8 (Finalização e Integração)</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Tecnologias Envolvidas:</h6>
+                <p>Lógica C/C++, Integração de Múltiplos Sensores/Atuadores, Serial Communication.</p>
+                
+                <h6 class="mt-3 text-epic">O Desafio (Onde a coisa ficou feia):</h6>
+                <p>A **integração de código**. Fazer várias funções rodarem **simultaneamente** (ou parecerem simultâneas) sem a ajuda de um sistema operacional multi-tarefa. A complicação é evitar que o `delay` de uma função bloqueie todo o resto.</p>
+
+                <h6 class="mt-3" style="color: #00FFC0;">A Solução e Aprendizado (A Vitória!):</h6>
+                <p>Substituí a função `delay()` por checagens do `millis()`, criando um **scheduler não-bloqueante**. Essa é a técnica de mestre para fazer o código parecer que está rodando em paralelo, ensinando o valor da **programação assíncrona**.</p>
+
+                <hr>
+                <a href="#" class="btn btn-neon" target="_blank" style="display: none;">Acessar Projeto (Link/Repo)</a>
+                <p class="text-muted mt-2">Link de acesso não disponível.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    // Array para armazenar comentários em memória (simulando JSON)
+    let comentarios = [];
+
+    // Carregar comentários ao iniciar
+    window.addEventListener('DOMContentLoaded', carregarComentarios);
+
+    // Função para adicionar comentário
+    document.getElementById('formComentario').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const novoComentario = {
+            id: Date.now(),
+            nome: document.getElementById('nomeUsuario').value,
+            email: document.getElementById('emailUsuario').value,
+            projeto: document.getElementById('projetoRelacionado').value,
+            comentario: document.getElementById('comentarioTexto').value,
+            avaliacao: parseInt(document.getElementById('avaliacaoNota').value),
+            data: new Date().toLocaleString('pt-BR')
+        };
+        
+        comentarios.push(novoComentario);
+        exibirComentarios();
+        this.reset();
+        
+        // Feedback visual
+        alert('✅ Comentário adicionado com sucesso!');
+    });
+
+    // Função para carregar comentários
+    function carregarComentarios() {
+        exibirComentarios();
+    }
+
+    // Função para exibir comentários
+    function exibirComentarios() {
+        const lista = document.getElementById('listaComentarios');
+        document.getElementById('totalComentarios').textContent = comentarios.length;
+        
+        if (comentarios.length === 0) {
+            lista.innerHTML = '<p class="text-muted text-center">Nenhum comentário cadastrado ainda.</p>';
+            return;
+        }
+        
+        lista.innerHTML = '';
+        
+        // Ordenar por data mais recente
+        const comentariosOrdenados = [...comentarios].reverse();
+        
+        comentariosOrdenados.forEach(com => {
+            const estrelas = '⭐'.repeat(com.avaliacao);
+            
+            const cardHTML = `
+                <div class="comentario-card">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                        <div>
+                            <h6 class="mb-1" style="color: #00FFC0;">${com.nome}</h6>
+                            <small class="text-muted">${com.email}</small>
+                        </div>
+                        <button class="btn btn-sm btn-outline-light" onclick="excluirComentario(${com.id})">
+                            🗑️
+                        </button>
+                    </div>
+                    <div class="mb-2">
+                        <span class="badge bg-secondary">${com.projeto}</span>
+                        <span class="estrelas ms-2">${estrelas}</span>
+                    </div>
+                    <p class="mb-2">${com.comentario}</p>
+                    <small class="text-muted">📅 ${com.data}</small>
+                </div>
+            `;
+            
+            lista.innerHTML += cardHTML;
+        });
+    }
+
+    // Função para excluir comentário
+    function excluirComentario(id) {
+        if (confirm('Tem certeza que deseja excluir este comentário?')) {
+            comentarios = comentarios.filter(c => c.id !== id);
+            exibirComentarios();
+        }
+    }
+
+    // Função para limpar todos os comentários
+    function limparComentarios() {
+        if (confirm('Tem certeza que deseja limpar TODOS os comentários?')) {
+            comentarios = [];
+            exibirComentarios();
+            alert('✅ Todos os comentários foram removidos!');
+        }
+    }
+
+    // Função para exportar JSON
+    function exportarJSON() {
+        if (comentarios.length === 0) {
+            alert('⚠️ Não há comentários para exportar!');
+            return;
+        }
+        
+        const jsonString = JSON.stringify(comentarios, null, 2);
+        const blob = new Blob([jsonString], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `comentarios_logbook_${Date.now()}.json`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        
+        alert('✅ JSON exportado com sucesso!');
+    }
+</script>
+</body>
+</html>
